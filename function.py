@@ -20,3 +20,14 @@ add(1,2,3,4)
 def student(**kwargs):
     print(kwargs)
 student(empid=101,name="Hari",course="java")
+student(empid=102,name="prithiv",course="python")
+
+for i in range(1,50):
+    if(i%3==0 and i%5==0):
+        print("Busfiss")
+    elif(i%3==0):
+        print("Bus")
+    elif(i%5==0):
+        print("fiss")
+    else:
+        print(i)
