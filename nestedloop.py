@@ -23,3 +23,14 @@ def fre_check():
 
 fre_check()
 
+def empcheck():
+    emp=['hari','aswin','aknesh','hari','arun','hari','aswin','arun']
+    count={}
+    for word in emp:
+        if(word in count):
+            count[word]+=1
+        else:
+            count[word]=1
+    print(count)
+
+empcheck()
